@@ -25,3 +25,13 @@ https://screamingbrainstudios.itch.io/seamless-space-backgrounds
 https://jik-a-4.itch.io/metro
 
 `backgrounds/terra.png` foi montado com os tiles, ruas e árvores desse pacote pelo script `metrocity/gerar_chao_terra.py`.
+
+## Fonte — SIL Open Font License 1.1
+
+**Tiny5** — The Tiny5 Project Authors
+https://github.com/Gissio/font_tiny5
+Licença: `fonts/OFL-Tiny5.txt`
+
+## Sprites dos personagens
+
+Desenhados para este jogo (pixel art original), gerados por `sprites/gerar_sprites.py`.
